@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Arsic Fitness sports and fitness gear catalog">
+    <title>Home | Arsic Fitness</title>
+    <link rel="icon" href="images/hero.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="visually-hidden-focusable" href="#main">Skip to content</a>
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Arsic <span class="accent">Fitness</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current=page href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="gym.html">Gym Equipment</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="sports.html">Sports Equipment</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="accessories.html">Fitness Accessories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="guide.html">Buying Guide</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main id="main">
+      <header class="hero star-hero">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+        <div class="container">
+          <div class="row align-items-center py-5">
+            <div class="col-md-6">
+              <p class="eyebrow">SPORTS &amp; FITNESS CATALOG</p>
+              <h1>Find your<br><span class="accent">training kit.</span></h1>
+              <p class="lead my-4">Find the right equipment for your sport, space and budget.</p>
+              <a class="btn btn-orange btn-lg me-2 mb-2" href="#categories">Explore gear</a>
+              <a class="btn btn-outline-light btn-lg mb-2" href="guide.html">Buying guide</a>
+            </div>
+            <div class="col-md-6">
+              <figure class="hero-product">
+                <img src="images/hero-dumbbell.svg" alt="Adjustable dumbbell with coral accents">
+                <figcaption>
+                  <strong>Adjustable dumbbell</strong>
+                  <a href="gym.html">Browse gym gear</a>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div class="container pb-3"><button type="button" id="motion-toggle" class="btn btn-sm btn-outline-light" hidden>Pause stars</button></div>
+      </header>
+      <section class="container py-5" id="categories">
+        <p class="eyebrow">THE COLLECTIONS</p>
+        <h2 class="section-title mb-4">Browse by activity</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <a class="category-link" href="gym.html">
+            <article class="card">
+              <img src="images/dumbbell.svg" alt="Gym Equipment illustration">
+              <div class="card-body">
+                <h3>Gym Equipment</h3>
+                <p>Build strength at home or in the gym.</p>
+                <span class="fw-bold">Browse collection</span>
+              </div>
+            </article>
+            </a>
+          </div>
+          <div class="col-md-4">
+            <a class="category-link" href="sports.html">
+            <article class="card">
+              <img src="images/basketball.svg" alt="Sports Equipment illustration">
+              <div class="card-body">
+                <h3>Sports Equipment</h3>
+                <p>Get ready for your next game.</p>
+                <span class="fw-bold">Browse collection</span>
+              </div>
+            </article>
+            </a>
+          </div>
+          <div class="col-md-4">
+            <a class="category-link" href="accessories.html">
+            <article class="card">
+              <img src="images/bands.svg" alt="Fitness Accessories illustration">
+              <div class="card-body">
+                <h3>Fitness Accessories</h3>
+                <p>Small essentials that make training easier.</p>
+                <span class="fw-bold">Browse collection</span>
+              </div>
+            </article>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="container py-4">
+        <h2 class="section-title mb-4">Featured gear</h2>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3 product" data-price="1499">
+            <article class="card">
+              <img class="product-img" src="images/dumbbell.svg" alt="Illustration of Adjustable Dumbbell">
+              <div class="card-body d-flex flex-column">
+                <h3>Adjustable Dumbbell</h3>
+                <p>Flexible weight selection for strength training.</p>
+                <p class="price mt-auto">₱1,499</p>
+                <a class="btn btn-outline-dark" href="guide.html#calculator">Plan your budget</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3 product" data-price="799">
+            <article class="card">
+              <img class="product-img" src="images/basketball.svg" alt="Illustration of Basketball">
+              <div class="card-body d-flex flex-column">
+                <h3>Basketball</h3>
+                <p>Textured grip for recreational court play.</p>
+                <p class="price mt-auto">₱799</p>
+                <a class="btn btn-outline-dark" href="guide.html#calculator">Plan your budget</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3 product" data-price="349">
+            <article class="card">
+              <img class="product-img" src="images/bands.svg" alt="Illustration of Resistance Bands">
+              <div class="card-body d-flex flex-column">
+                <h3>Resistance Bands</h3>
+                <p>Portable bands for warmups and resistance work.</p>
+                <p class="price mt-auto">₱349</p>
+                <a class="btn btn-outline-dark" href="guide.html#calculator">Plan your budget</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="container py-5">
+        <div class="panel p-4 p-md-5">
+          <h2 class="section-title">What fits in ₱3,000?</h2>
+          <p>Compare essentials and build your own fitness kit with our buying guide.</p>
+          <a class="btn btn-orange" href="guide.html">Build your kit</a>
+        </div>
+      </section>
+    </main>
+    <footer class="py-5 mt-5">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h2 class="h4 fw-bold">Arsic <span class="accent">Fitness</span></h2>
+            <p>Equipment for home training and court sports.</p>
+            <p>Educational static catalog • Illustrative prices in PHP</p>
+          </div>
+          <div class="col-md-6">
+            <h2 class="h5">Explore</h2>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="index.html">Home</a>
+              <a href="gym.html">Gym Equipment</a>
+              <a href="sports.html">Sports Equipment</a>
+              <a href="accessories.html">Fitness Accessories</a>
+              <a href="guide.html">Buying Guide</a>
+              <a href="about.html">About</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+        <hr><p class="mb-0">© 2026 Arsic Fitness • ITC Final Project • Rommel P. Pasiolan</p>
+      </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <canvas id="cursor-stars" aria-hidden="true"></canvas>
+    <script src="js/stars.js"></script>
+  </body>
+</html>

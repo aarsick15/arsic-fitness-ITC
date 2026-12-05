@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Arsic Fitness sports and fitness gear catalog">
+    <title>Contact | Arsic Fitness</title>
+    <link rel="icon" href="images/hero.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="visually-hidden-focusable" href="#main">Skip to content</a>
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Arsic <span class="accent">Fitness</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link "  href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="gym.html">Gym Equipment</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="sports.html">Sports Equipment</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="accessories.html">Fitness Accessories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="guide.html">Buying Guide</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current=page href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main id="main">
+      <header class="page-head">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+        <div class="container">
+          <p class="eyebrow accent">ARSIC FITNESS</p>
+          <h1>Contact</h1>
+          <p class="lead mb-0">Questions, feedback or suggestions?</p>
+        </div>
+        <div class="container"><button type="button" id="motion-toggle" class="btn btn-sm btn-outline-light mt-2" hidden>Pause stars</button></div>
+      </header>
+      <section class="container py-5">
+        <div class="row g-4">
+          <div class="col-md-5">
+            <h2 class="section-title">Let's talk gear.</h2>
+            <p>Use this demonstration form to test the website's input validation.</p>
+            <div class="panel">
+              <h3 class="h5">Project information</h3>
+              <p>Arsic Fitness • Philippines</p>
+              <p>ITC Final Project, 2026</p>
+              <p>This static website does not send messages or collect personal data.</p>
+            </div>
+          </div>
+          <div class="col-md-7">
+            <form id="contactForm" class="panel" novalidate>
+              <h2 class="h4">Send feedback (demo)</h2>
+              <label class="form-label" for="name">Full name</label>
+              <input class="form-control mb-3" id="name" required minlength="2" autocomplete="name"><div class="invalid-feedback mb-3">Please enter your full name (at least 2 characters).</div>
+              <label class="form-label" for="email">Email address</label>
+              <input class="form-control mb-3" id="email" type="email" required autocomplete="email"><div class="invalid-feedback mb-3">Please enter a valid email address.</div>
+              <label class="form-label" for="subject">Subject</label>
+              <select id="subject" class="form-select mb-3" required><option value="">Choose a subject</option><option>Product question</option><option>Website feedback</option><option>Other</option></select><div class="invalid-feedback mb-3">Please choose a subject.</div>
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-control mb-3" id="message" rows="5" required minlength="10"></textarea><div class="invalid-feedback mb-3">Message must be at least 10 characters.</div><button class="btn btn-orange" type="submit">Validate message</button>
+              <p class="alert alert-success mt-3" id="confirmation" role="status" hidden>Form validated successfully. This is a demo; no message was sent.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="py-5 mt-5">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h2 class="h4 fw-bold">Arsic <span class="accent">Fitness</span></h2>
+            <p>Equipment for home training and court sports.</p>
+            <p>Educational static catalog • Illustrative prices in PHP</p>
+          </div>
+          <div class="col-md-6">
+            <h2 class="h5">Explore</h2>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="index.html">Home</a>
+              <a href="gym.html">Gym Equipment</a>
+              <a href="sports.html">Sports Equipment</a>
+              <a href="accessories.html">Fitness Accessories</a>
+              <a href="guide.html">Buying Guide</a>
+              <a href="about.html">About</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+        <hr><p class="mb-0">© 2026 Arsic Fitness • ITC Final Project • Rommel P. Pasiolan</p>
+      </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <canvas id="cursor-stars" aria-hidden="true"></canvas>
+    <script src="js/stars.js"></script>
+  </body>
+</html>

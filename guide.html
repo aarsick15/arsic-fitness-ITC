@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Arsic Fitness sports and fitness gear catalog">
+    <title>Buying Guide | Arsic Fitness</title>
+    <link rel="icon" href="images/hero.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="visually-hidden-focusable" href="#main">Skip to content</a>
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Arsic <span class="accent">Fitness</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link "  href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="gym.html">Gym Equipment</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="sports.html">Sports Equipment</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="accessories.html">Fitness Accessories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current=page href="guide.html">Buying Guide</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main id="main">
+      <header class="page-head">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+        <div class="container">
+          <p class="eyebrow accent">ARSIC FITNESS</p>
+          <h1>Buying Guide</h1>
+          <p class="lead mb-0">Buy what fits your routine, not just what looks impressive.</p>
+        </div>
+        <div class="container"><button type="button" id="motion-toggle" class="btn btn-sm btn-outline-light mt-2" hidden>Pause stars</button></div>
+      </header>
+      <section class="container py-5">
+        <h2 class="section-title">Three things to consider</h2>
+        <div class="row g-3 mb-5">
+          <div class="col-md-4">
+            <article class="panel h-100">
+              <h3 class="h5 fw-bold">Your goal</h3>
+              <p>Choose gear for the activities you actually enjoy. Start with versatile essentials.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="panel h-100">
+              <h3 class="h5 fw-bold">Your space</h3>
+              <p>Measure your training area and consider storage before buying bulky equipment.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="panel h-100">
+              <h3 class="h5 fw-bold">Your budget</h3>
+              <p>Compare materials, fit, durability and warranty. Set a spending limit before shopping.</p>
+            </article>
+          </div>
+        </div>
+        <div class="panel mb-5">
+          <h2>Choose a starter kit</h2>
+          <p>Check what your gym or school already provides before buying your own equipment.</p>
+          <div class="table-responsive">
+            <table class="table">
+              <caption>Example combinations using catalog prices</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Activity</th>
+                  <th scope="col">Kit</th>
+                  <th scope="col">Estimate</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Home strength</th>
+                  <td>Dumbbell + bands</td>
+                  <td>₱1,848</td>
+                </tr>
+                <tr>
+                  <th scope="row">Court practice</th>
+                  <td>Basketball + bottle</td>
+                  <td>₱1,048</td>
+                </tr>
+                <tr>
+                  <th scope="row">Floor training</th>
+                  <td>Mat + bands</td>
+                  <td>₱848</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Inspect equipment before use and follow manufacturer instructions.</p>
+        </div>
+        <section class="panel" id="calculator">
+          <h2 class="section-title">Build your fitness kit</h2>
+          <p>Set your budget and enter quantities to calculate estimated expenses.</p>
+          <form id="budgetForm">
+            <label for="budget" class="form-label">Available budget (PHP)</label>
+            <input class="form-control mb-4" id="budget" type="number" min="0" step="1" value="3000" required>
+            <div class="table-responsive">
+              <table class="table align-middle">
+                <thead>
+                  <tr>
+                    <th>Equipment</th>
+                    <th>Unit price</th>
+                    <th scope="col">Quantity</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Adjustable Dumbbell</td>
+                    <td>₱1,499</td>
+                    <td><input aria-label="Quantity of Adjustable Dumbbell" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="1499">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Kettlebell</td>
+                    <td>₱899</td>
+                    <td><input aria-label="Quantity of Kettlebell" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="899">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Weight Bench</td>
+                    <td>₱2,499</td>
+                    <td><input aria-label="Quantity of Weight Bench" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="2499">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Barbell Set</td>
+                    <td>₱3,299</td>
+                    <td><input aria-label="Quantity of Barbell Set" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="3299">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Basketball</td>
+                    <td>₱799</td>
+                    <td><input aria-label="Quantity of Basketball" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="799">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Football</td>
+                    <td>₱699</td>
+                    <td><input aria-label="Quantity of Football" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="699">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Badminton Racket</td>
+                    <td>₱599</td>
+                    <td><input aria-label="Quantity of Badminton Racket" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="599">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Pickleball Paddle</td>
+                    <td>₱1,099</td>
+                    <td><input aria-label="Quantity of Pickleball Paddle" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="1099">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Resistance Bands</td>
+                    <td>₱349</td>
+                    <td><input aria-label="Quantity of Resistance Bands" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="349">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Yoga Mat</td>
+                    <td>₱499</td>
+                    <td><input aria-label="Quantity of Yoga Mat" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="499">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Training Gloves</td>
+                    <td>₱299</td>
+                    <td><input aria-label="Quantity of Training Gloves" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="299">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Water Bottle</td>
+                    <td>₱249</td>
+                    <td><input aria-label="Quantity of Water Bottle" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="249">
+                    </td>
+                  </tr>
+                <tr>
+                    <td>Weight Plates Pair</td>
+                    <td>₱1,299</td>
+                    <td><input aria-label="Quantity of Weight Plates Pair" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="1299"></td>
+                  </tr>
+                  <tr>
+                    <td>Pull-Up Bar</td>
+                    <td>₱799</td>
+                    <td><input aria-label="Quantity of Pull-Up Bar" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="799"></td>
+                  </tr>
+                  <tr>
+                    <td>Stationary Bike</td>
+                    <td>₱6,999</td>
+                    <td><input aria-label="Quantity of Stationary Bike" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="6999"></td>
+                  </tr>
+                  <tr>
+                    <td>Push-Up Bars</td>
+                    <td>₱399</td>
+                    <td><input aria-label="Quantity of Push-Up Bars" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="399"></td>
+                  </tr>
+                  <tr>
+                    <td>Volleyball</td>
+                    <td>₱749</td>
+                    <td><input aria-label="Quantity of Volleyball" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="749"></td>
+                  </tr>
+                  <tr>
+                    <td>Table Tennis Set</td>
+                    <td>₱599</td>
+                    <td><input aria-label="Quantity of Table Tennis Set" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="599"></td>
+                  </tr>
+                  <tr>
+                    <td>Boxing Gloves</td>
+                    <td>₱1,299</td>
+                    <td><input aria-label="Quantity of Boxing Gloves" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="1299"></td>
+                  </tr>
+                  <tr>
+                    <td>Swim Goggles</td>
+                    <td>₱399</td>
+                    <td><input aria-label="Quantity of Swim Goggles" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="399"></td>
+                  </tr>
+                  <tr>
+                    <td>Jump Rope</td>
+                    <td>₱199</td>
+                    <td><input aria-label="Quantity of Jump Rope" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="199"></td>
+                  </tr>
+                  <tr>
+                    <td>Foam Roller</td>
+                    <td>₱599</td>
+                    <td><input aria-label="Quantity of Foam Roller" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="599"></td>
+                  </tr>
+                  <tr>
+                    <td>Gym Duffel Bag</td>
+                    <td>₱899</td>
+                    <td><input aria-label="Quantity of Gym Duffel Bag" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="899"></td>
+                  </tr>
+                  <tr>
+                    <td>Shaker Bottle</td>
+                    <td>₱179</td>
+                    <td><input aria-label="Quantity of Shaker Bottle" class="form-control quantity" type="number" min="0" max="20" step="1" value="0" data-price="179"></td>
+                  </tr>
+                  </tbody>
+              </table>
+            </div>
+            <div class="row g-3 mb-3" aria-live="polite">
+              <div class="col-md-6">
+                <div class="panel">
+                  <p>Total expenses</p>
+                  <h3 id="total">₱0.00</h3>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="panel">
+                  <p>Budget status</p>
+                  <h3 id="balance"></h3>
+                </div>
+              </div>
+            </div>
+            <button class="btn btn-orange" type="submit">Calculate</button>
+            <button class="btn btn-outline-dark" type="reset">Reset</button>
+          </form>
+        </section>
+      </section>
+    </main>
+    <footer class="py-5 mt-5">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h2 class="h4 fw-bold">Arsic <span class="accent">Fitness</span></h2>
+            <p>Equipment for home training and court sports.</p>
+            <p>Educational static catalog • Illustrative prices in PHP</p>
+          </div>
+          <div class="col-md-6">
+            <h2 class="h5">Explore</h2>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="index.html">Home</a>
+              <a href="gym.html">Gym Equipment</a>
+              <a href="sports.html">Sports Equipment</a>
+              <a href="accessories.html">Fitness Accessories</a>
+              <a href="guide.html">Buying Guide</a>
+              <a href="about.html">About</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+        <hr><p class="mb-0">© 2026 Arsic Fitness • ITC Final Project • Rommel P. Pasiolan</p>
+      </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <canvas id="cursor-stars" aria-hidden="true"></canvas>
+    <script src="js/stars.js"></script>
+  </body>
+</html>

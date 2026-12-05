@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Arsic Fitness sports and fitness gear catalog">
+    <title>Fitness Accessories | Arsic Fitness</title>
+    <link rel="icon" href="images/hero.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="visually-hidden-focusable" href="#main">Skip to content</a>
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Arsic <span class="accent">Fitness</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link "  href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="gym.html">Gym Equipment</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="sports.html">Sports Equipment</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current=page href="accessories.html">Fitness Accessories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="guide.html">Buying Guide</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link "  href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main id="main">
+      <header class="page-head">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+        <div class="container">
+          <p class="eyebrow accent">ARSIC FITNESS</p>
+          <h1>Fitness Accessories</h1>
+          <p class="lead mb-0">Small essentials that make training easier.</p>
+        </div>
+        <div class="container"><button type="button" id="motion-toggle" class="btn btn-sm btn-outline-light mt-2" hidden>Pause stars</button></div>
+      </header>
+      <section class="container py-5">
+        <h2 class="section-title">Find your gear</h2>
+        <p class="small-note">Illustrative products and estimated prices; not an actual store.</p>
+        <div class="panel mb-4">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="search" class="form-label">Search gear</label>
+              <input class="form-control" id="search" type="search" placeholder="Search by name or description">
+            </div>
+            <div class="col-md-3">
+              <label for="priceFilter" class="form-label">Maximum price</label>
+              <select class="form-select" id="priceFilter"><option value="999999">Any price</option><option value="200">Up to ₱200</option><option value="400">Up to ₱400</option><option value="600">Up to ₱600</option><option value="1000">Up to ₱1,000</option></select>
+            </div>
+            <div class="col-md-3">
+              <label for="sort" class="form-label">Sort by</label>
+              <select class="form-select" id="sort"><option value="default">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="az">Name: A to Z</option></select>
+            </div>
+          </div>
+        </div>
+        <p id="count" aria-live="polite"></p>
+        <div class="row g-4" id="products">
+          <div class="col-sm-6 col-lg-3 product" data-price="349">
+            <article class="card">
+              <img class="product-img" src="images/bands.svg" alt="Illustration of Resistance Bands">
+              <div class="card-body d-flex flex-column">
+                <h3>Resistance Bands</h3>
+                <p>Portable bands for warmups and resistance work.</p>
+                <p class="price mt-auto">₱349</p>
+                <a class="btn btn-outline-dark" href="guide.html#calculator">Plan your budget</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3 product" data-price="499">
+            <article class="card">
+              <img class="product-img" src="images/mat.svg" alt="Illustration of Yoga Mat">
+              <div class="card-body d-flex flex-column">
+                <h3>Yoga Mat</h3>
+                <p>Cushioned surface for floor exercises.</p>
+                <p class="price mt-auto">₱499</p>
+                <a class="btn btn-outline-dark" href="guide.html#calculator">Plan your budget</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3 product" data-price="299">
+            <article class="card">
+              <img class="product-img" src="images/gloves.svg" alt="Illustration of Training Gloves">
+              <div class="card-body d-flex flex-column">
+                <h3>Training Gloves</h3>
+                <p>Padded palms and a secure wrist strap.</p>
+                <p class="price mt-auto">₱299</p>
+                <a class="btn btn-outline-dark" href="guide.html#calculator">Plan your budget</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3 product" data-price="249">
+            <article class="card">
+              <img class="product-img" src="images/bottle.svg" alt="Illustration of Water Bottle">
+              <div class="card-body d-flex flex-column">
+                <h3>Water Bottle</h3>
+                <p>Reusable bottle for everyday hydration.</p>
+                <p class="price mt-auto">₱249</p>
+                <a class="btn btn-outline-dark" href="guide.html#calculator">Plan your budget</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3 product" data-price="199">
+            <article class="card">
+              <img class="product-img" src="images/rope.svg" alt="Illustration of Jump Rope">
+              <div class="card-body d-flex flex-column">
+                <h3>Jump Rope</h3>
+                <p>Adjustable rope for cardio and warmups.</p>
+                <p class="price mt-auto">₱199</p>
+                <a class="btn btn-outline-dark" href="guide.html#calculator">Plan your budget</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3 product" data-price="599">
+            <article class="card">
+              <img class="product-img" src="images/roller.svg" alt="Illustration of Foam Roller">
+              <div class="card-body d-flex flex-column">
+                <h3>Foam Roller</h3>
+                <p>Firm roller for post-workout muscle recovery.</p>
+                <p class="price mt-auto">₱599</p>
+                <a class="btn btn-outline-dark" href="guide.html#calculator">Plan your budget</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3 product" data-price="899">
+            <article class="card">
+              <img class="product-img" src="images/bag.svg" alt="Illustration of Gym Duffel Bag">
+              <div class="card-body d-flex flex-column">
+                <h3>Gym Duffel Bag</h3>
+                <p>Roomy bag with space for shoes and clothes.</p>
+                <p class="price mt-auto">₱899</p>
+                <a class="btn btn-outline-dark" href="guide.html#calculator">Plan your budget</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3 product" data-price="179">
+            <article class="card">
+              <img class="product-img" src="images/shaker.svg" alt="Illustration of Shaker Bottle">
+              <div class="card-body d-flex flex-column">
+                <h3>Shaker Bottle</h3>
+                <p>Leak-proof bottle with a mixing ball.</p>
+                <p class="price mt-auto">₱179</p>
+                <a class="btn btn-outline-dark" href="guide.html#calculator">Plan your budget</a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <p id="empty" hidden>No matching gear. Try a different search or price.</p>
+      </section>
+    </main>
+    <footer class="py-5 mt-5">
+        <canvas class="banner-stars" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h2 class="h4 fw-bold">Arsic <span class="accent">Fitness</span></h2>
+            <p>Equipment for home training and court sports.</p>
+            <p>Educational static catalog • Illustrative prices in PHP</p>
+          </div>
+          <div class="col-md-6">
+            <h2 class="h5">Explore</h2>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="index.html">Home</a>
+              <a href="gym.html">Gym Equipment</a>
+              <a href="sports.html">Sports Equipment</a>
+              <a href="accessories.html">Fitness Accessories</a>
+              <a href="guide.html">Buying Guide</a>
+              <a href="about.html">About</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+        <hr><p class="mb-0">© 2026 Arsic Fitness • ITC Final Project • Rommel P. Pasiolan</p>
+      </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <canvas id="cursor-stars" aria-hidden="true"></canvas>
+    <script src="js/stars.js"></script>
+  </body>
+</html>
