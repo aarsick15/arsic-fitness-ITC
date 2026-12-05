@@ -195,6 +195,19 @@ footer :focus-visible {
 }
 
 .navbar, .hero, .page-head, footer { position: relative; isolation: isolate; overflow: hidden; }
+canvas {
+    pointer-events: none !important;
+}
+
+.navbar-toggler {
+    position: relative;
+    z-index: 100;
+}
+
+.navbar-collapse {
+    position: relative;
+    z-index: 100;
+}
 .banner-stars { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .navbar > .container, .hero > .container, .page-head > .container, footer > .container { position: relative; }
 #cursor-stars { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1100; }
